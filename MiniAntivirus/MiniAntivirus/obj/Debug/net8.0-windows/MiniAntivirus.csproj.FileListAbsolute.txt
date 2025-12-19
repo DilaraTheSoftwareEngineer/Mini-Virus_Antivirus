@@ -1,0 +1,14 @@
+C:\Users\vtef\Desktop\MiniAntivirus\MiniAntivirus\obj\Debug\net8.0-windows\MiniAntivirus.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vtef\Desktop\MiniAntivirus\MiniAntivirus\obj\Debug\net8.0-windows\MiniAntivirus.AssemblyInfoInputs.cache
+C:\Users\vtef\Desktop\MiniAntivirus\MiniAntivirus\obj\Debug\net8.0-windows\MiniAntivirus.AssemblyInfo.cs
+C:\Users\vtef\Desktop\MiniAntivirus\MiniAntivirus\obj\Debug\net8.0-windows\MiniAntivirus.csproj.CoreCompileInputs.cache
+C:\Users\vtef\Desktop\MiniAntivirus\MiniAntivirus\bin\Debug\net8.0-windows\MiniAntivirus.exe
+C:\Users\vtef\Desktop\MiniAntivirus\MiniAntivirus\bin\Debug\net8.0-windows\MiniAntivirus.deps.json
+C:\Users\vtef\Desktop\MiniAntivirus\MiniAntivirus\bin\Debug\net8.0-windows\MiniAntivirus.runtimeconfig.json
+C:\Users\vtef\Desktop\MiniAntivirus\MiniAntivirus\bin\Debug\net8.0-windows\MiniAntivirus.dll
+C:\Users\vtef\Desktop\MiniAntivirus\MiniAntivirus\bin\Debug\net8.0-windows\MiniAntivirus.pdb
+C:\Users\vtef\Desktop\MiniAntivirus\MiniAntivirus\obj\Debug\net8.0-windows\MiniAntivirus.dll
+C:\Users\vtef\Desktop\MiniAntivirus\MiniAntivirus\obj\Debug\net8.0-windows\refint\MiniAntivirus.dll
+C:\Users\vtef\Desktop\MiniAntivirus\MiniAntivirus\obj\Debug\net8.0-windows\MiniAntivirus.pdb
+C:\Users\vtef\Desktop\MiniAntivirus\MiniAntivirus\obj\Debug\net8.0-windows\MiniAntivirus.genruntimeconfig.cache
+C:\Users\vtef\Desktop\MiniAntivirus\MiniAntivirus\obj\Debug\net8.0-windows\ref\MiniAntivirus.dll
